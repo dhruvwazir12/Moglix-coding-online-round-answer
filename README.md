@@ -1,4 +1,4 @@
-# Longest Valid Parentheses (LeetCode 32)
+# Longest Valid Parentheses 
 
 ## Description
 This project implements the **Longest Valid Parentheses** problem using a **stack-based approach** in C++.

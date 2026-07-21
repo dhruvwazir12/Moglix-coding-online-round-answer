@@ -128,7 +128,3 @@ Length of longest valid parentheses substring = 2
 ```
 
 ---
-
-## Author
-
-Implementation of LeetCode 32 – Longest Valid Parentheses using the Stack approach in C++.
